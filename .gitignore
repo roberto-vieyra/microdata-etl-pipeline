@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files (Do not commit real microdata to the repository)
+data/raw/*
+data/processed/*
+*.csv
+*.sav
+*.dta
+*.parquet
+*.xlsx
+
+# Except for tiny dummy datasets used for testing
+!data/raw/dummy_sample.csv
+
+# Environment variables
+.env
